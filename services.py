@@ -12,7 +12,7 @@ from models import (
 class FreightCostCalculator:
     BASE_DISPATCH_FEE = 12.0
     RATE_PER_CHARGEABLE_KG = 3.5
-    COD_PROCESSING_PERCENTAGE = 0.03  # 2% fee on cash on delivery collections
+    COD_PROCESSING_PERCENTAGE = 0.03# 2% fee on cash on delivery collections
 
     @classmethod
     def calculate_shipping_quote(cls, dimensions: PackageDimensions, cod_amount: float = 0.0) -> float:
