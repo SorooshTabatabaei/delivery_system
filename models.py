@@ -27,7 +27,7 @@ class CourierVehicle:
     @property
     def max_capacity_kg(self) -> float:
         if self.vehicle_type == VehicleType.MOTORCYCLE:
-            return 25.0
+            return 30.0
         elif self.vehicle_type == VehicleType.VAN:
             return 400.0
         elif self.vehicle_type == VehicleType.REFRIGERATED_VAN:
