@@ -222,3 +222,7 @@ __marimo__/
 # Streamlit
 .streamlit/secrets.toml
 
+
+
+waybills/*
+!waybills/sample_waybill.pdf
