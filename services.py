@@ -10,7 +10,7 @@ from models import (
 )
 
 class FreightCostCalculator:
-    BASE_DISPATCH_FEE = 12.0
+    BASE_DISPATCH_FEE = 15.0
     RATE_PER_CHARGEABLE_KG = 3.5
     COD_PROCESSING_PERCENTAGE = 0.02  # 2% fee on cash on delivery collections
 
