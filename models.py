@@ -5,9 +5,10 @@ from typing import List, Optional
 import uuid
 
 class VehicleType(Enum):
-    MOTORCYCLE = "motorcycle"  # Max 25kg
-    VAN = "van"                # Max 400kg
-    TRUCK = "truck"            # Max 3000kg
+    MOTORCYCLE = "motorcycle"        # Max 25kg
+    VAN = "van"                      # Max 400kg
+    REFRIGERATED_VAN = "refrigerated_van"  # Max 800kg
+    TRUCK = "truck"                  # Max 3000kg
 
 class ShipmentStage(Enum):
     CREATED = "created"
@@ -29,6 +30,8 @@ class CourierVehicle:
             return 25.0
         elif self.vehicle_type == VehicleType.VAN:
             return 400.0
+        elif self.vehicle_type == VehicleType.REFRIGERATED_VAN:
+            return 800.0
         return 3000.0
 
 @dataclass
